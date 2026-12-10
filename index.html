@@ -5,52 +5,77 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta
     name="description"
-    content="Susmita Fitness Gym — Strength training, functional conditioning, personal coaching, and recovery classes built for every fitness level."
+    content="Bake&amp;Bite — Artisanal sourdough bakery, laminated French pastries, seasonal tarts, and specialty espresso baked fresh every morning."
   />
-  <title>Susmita Fitness Gym | Strength, Conditioning &amp; Coaching</title>
+  <title>Bake&amp;Bite | Artisanal Bakery, Sourdough &amp; Morning Pastries</title>
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Header / Navbar -->
+  <!-- Warm Morning Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <span>First oven batch drops at <strong>6:30 AM</strong> daily &middot; Stone-milled heritage grain</span>
+      <a href="#schedule" class="announcement-link">See today&rsquo;s oven schedule &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#home" class="brand" aria-label="Susmita Fitness Gym Home">
-        <img src="assets/logo.svg" alt="Susmita Fitness Gym Logo" class="brand-logo" width="44" height="44" />
+      <a href="#home" class="brand" aria-label="Bake and Bite Home">
+        <img src="assets/logo.svg" alt="Bake&amp;Bite Seal Logo" class="brand-logo" width="46" height="46" />
         <div class="brand-text">
-          <span class="brand-name">Susmita <span>Fitness</span></span>
-          <span class="brand-tagline">Strength &amp; Performance Gym</span>
+          <span class="brand-name">Bake<span>&amp;</span>Bite</span>
+          <span class="brand-tagline">Artisanal Bakery &amp; Cafe</span>
         </div>
       </a>
 
       <nav aria-label="Primary Navigation">
         <ul class="nav-links" id="navLinks">
-          <li><a href="#programs">Programs</a></li>
-          <li><a href="#facilities">Facilities</a></li>
-          <li><a href="#schedule">Schedule</a></li>
-          <li><a href="#membership">Membership</a></li>
-          <li><a href="#coaches">Coaches</a></li>
-          <li><a href="#join">Free Trial</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#craft">Our Craft</a></li>
+          <li><a href="#schedule">Oven Schedule</a></li>
+          <li><a href="#boxes">Boxes &amp; Cakes</a></li>
+          <li><a href="#visit">Visit Us</a></li>
         </ul>
       </nav>
 
       <div class="nav-actions">
-        <a href="#membership" class="btn btn-outline btn-sm">View Plans</a>
-        <a href="#join" class="btn btn-primary btn-sm">Start Free Trial</a>
+        <button
+          class="bag-trigger"
+          id="bagTrigger"
+          type="button"
+          aria-label="Open pre-order bag"
+          aria-controls="bagDrawer"
+          aria-expanded="false"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span>Order Bag</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+
+        <a href="#custom-cake" class="btn btn-primary btn-sm nav-cta">Custom Cake</a>
+
         <button
           class="menu-toggle"
           id="menuToggle"
           type="button"
           aria-label="Toggle navigation menu"
+          aria-controls="navLinks"
           aria-expanded="false"
         >
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
             <line x1="3" y1="6" x2="21" y2="6" />
             <line x1="3" y1="12" x2="21" y2="12" />
             <line x1="3" y1="18" x2="21" y2="18" />
@@ -60,437 +85,341 @@
     </div>
   </header>
 
-  <main>
+  <main id="home">
     <!-- Hero Section -->
-    <section class="hero" id="home">
-      <div class="hero-bg">
-        <img src="assets/hero-gym.jpg" alt="Susmita Fitness Gym interior with squat racks and Olympic barbells" />
-      </div>
-      <div class="container">
+    <section class="hero">
+      <div class="container hero-grid">
         <div class="hero-content">
-          <div class="hero-badge">
-            <span class="hero-badge-dot"></span>
-            Open Daily 5:30 AM – 10:30 PM
+          <div class="eyebrow-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Hand-Laminated &amp; Hearth-Baked Daily
           </div>
-          <h1>
-            Build Unbreakable <span class="highlight">Strength</span> Every Single Day
-          </h1>
+          <h1>Slow-Fermented Crumb. <em>Golden Morning</em> Bite.</h1>
           <p class="hero-lead">
-            Welcome to <strong>Susmita Fitness Gym</strong> — a high-performance training ground combining Olympic lifting zones, metabolic conditioning, and dedicated personal coaching for beginners and athletes alike.
+            Welcome to <strong>Bake&amp;Bite</strong> &mdash; a neighborhood sourdough and pastry house crafting
+            36-hour cold-fermented loaves, flaky cultured-butter viennoiserie, and seasonal tarts from scratch before dawn.
           </p>
-          <div class="hero-cta">
-            <a href="#join" class="btn btn-primary">
-              Claim 3-Day Free Pass
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="5" y1="12" x2="19" y2="12" />
-                <polyline points="12 5 19 12 12 19" />
-              </svg>
-            </a>
-            <a href="#programs" class="btn btn-outline">Explore Training Programs</a>
+
+          <div class="hero-cta-row">
+            <a href="#menu" class="btn btn-primary">Explore Today&rsquo;s Menu</a>
+            <button type="button" class="btn btn-outline" id="quickAddBoxBtn">
+              Pre-Order Morning Box &middot; $24
+            </button>
           </div>
 
-          <div class="hero-stats">
+          <dl class="hero-stats">
             <div>
-              <div class="stat-value">12,000<span>+</span></div>
-              <div class="stat-label">Sq. Ft. Training Floor</div>
+              <dt>36 hrs</dt>
+              <dd>Wild levain fermentation</dd>
             </div>
             <div>
-              <div class="stat-value">25<span>+</span></div>
-              <div class="stat-label">Weekly Group Classes</div>
+              <dt>84%</dt>
+              <dd>Cultured European butter</dd>
             </div>
             <div>
-              <div class="stat-value">100<span>%</span></div>
-              <div class="stat-label">Certified Coaching Staff</div>
+              <dt>6:30 AM</dt>
+              <dd>First warm pastry drop</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img
+              src="assets/hero-bakery.svg"
+              alt="Artisan oak board with freshly baked sourdough boule, flaky croissant, cardamom knot, berry tartlet, and latte art"
+              width="720"
+              height="560"
+            />
+            <div class="hero-float-badge">
+              <span class="badge-title">Today&rsquo;s Hero Bake</span>
+              <strong>Brown-Butter Cardamom Knot</strong>
+              <small>Warm out of the deck oven at 6:30 AM &amp; 2:30 PM</small>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Programs Section -->
-    <section class="section" id="programs">
+    <!-- Signature Menu Section -->
+    <section class="section menu-section" id="menu">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Training Disciplines</span>
-          <h2>Programs Engineered For Real Results</h2>
-          <p class="section-subtitle">
-            Whether your goal is fat loss, lean muscle hypertrophy, athletic speed, or pain-free mobility, our structured tracks meet you where you start.
-          </p>
-        </div>
-
-        <div class="programs-grid">
-          <article class="program-card reveal">
-            <div class="program-media">
-              <img src="assets/hero-gym.jpg" alt="Strength and Hypertrophy Lifting Zone" loading="lazy" />
-              <span class="program-tag">Strength</span>
-            </div>
-            <div class="program-body">
-              <h3>Strength &amp; Hypertrophy</h3>
-              <p>
-                Progressive barbell training, calibrated plates, power racks, and plate-loaded machines designed to build durable muscle and raw power.
-              </p>
-              <div class="program-meta">
-                <span>Level: <strong>All Levels</strong></span>
-                <span><strong>60 Min</strong> Sessions</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="program-card reveal">
-            <div class="program-media">
-              <img src="assets/training-zone.jpg" alt="Functional HIIT Conditioning Turf Track" loading="lazy" />
-              <span class="program-tag">Conditioning</span>
-            </div>
-            <div class="program-body">
-              <h3>HIIT &amp; Functional Turf</h3>
-              <p>
-                High-energy sled pushes, kettlebell complexes, battle ropes, and interval circuits that torch calories and skyrocket cardiovascular stamina.
-              </p>
-              <div class="program-meta">
-                <span>Level: <strong>Intermediate+</strong></span>
-                <span><strong>45 Min</strong> Burn</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="program-card reveal">
-            <div class="program-media">
-              <img src="assets/studio-mobility.jpg" alt="Mobility and Recovery Studio Space" loading="lazy" />
-              <span class="program-tag">Recovery</span>
-            </div>
-            <div class="program-body">
-              <h3>Mobility, Yoga &amp; Core</h3>
-              <p>
-                Guided joint mobility, breathwork, core stabilization, and active recovery sessions to keep your posture strong and injury-free.
-              </p>
-              <div class="program-meta">
-                <span>Level: <strong>Beginner Friendly</strong></span>
-                <span><strong>50 Min</strong> Flow</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Facilities / About Section -->
-    <section class="section section-alt" id="facilities">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-visual reveal">
-            <img src="assets/training-zone.jpg" alt="Functional conditioning floor at Susmita Fitness Gym" loading="lazy" />
-            <div class="about-badge-card">
-              <div>
-                <strong>Zero Crowd Wait Times</strong>
-                <span>8 competition squat racks &amp; full dumbbell runs up to 50 kg</span>
-              </div>
-              <img src="assets/logo.svg" alt="" width="44" height="44" aria-hidden="true" />
-            </div>
-          </div>
-
-          <div class="reveal">
-            <span class="eyebrow">Why Susmita Fitness Gym</span>
-            <h2>Built By Lifters. Designed For Community.</h2>
+        <div class="section-header-split">
+          <div>
+            <span class="section-kicker">Fresh From The Hearth</span>
+            <h2>Today&rsquo;s Signature Menu</h2>
             <p class="section-subtitle">
-              Founded by Head Coach Susmita, our gym bridges the gap between serious strength equipment and a welcoming, ego-free environment where every member is coached properly.
+              Browse our daily bakes and reserve items ahead for skip-the-line counter pickup.
             </p>
+          </div>
 
-            <div class="feature-list">
-              <div class="feature-item">
-                <div class="feature-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M6.5 6.5h11M6.5 17.5h11M4 10v4M20 10v4M7 8v8M17 8v8" />
-                  </svg>
-                </div>
-                <div>
-                  <h4>Pro-Grade Iron &amp; Cardio</h4>
-                  <p>Competition-spec barbells, turf sled lanes, Assault bikes, Concept2 rowers, and ergonomic cable stations.</p>
-                </div>
-              </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter menu by category">
+            <button class="filter-pill is-active" type="button" data-category="all" role="tab" aria-selected="true">All Bakes</button>
+            <button class="filter-pill" type="button" data-category="viennoiserie" role="tab" aria-selected="false">Viennoiserie</button>
+            <button class="filter-pill" type="button" data-category="sourdough" role="tab" aria-selected="false">Sourdough</button>
+            <button class="filter-pill" type="button" data-category="tarts" role="tab" aria-selected="false">Cakes &amp; Tarts</button>
+            <button class="filter-pill" type="button" data-category="coffee" role="tab" aria-selected="false">Coffee</button>
+          </div>
+        </div>
 
-              <div class="feature-item">
-                <div class="feature-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                    <circle cx="9" cy="7" r="4" />
-                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-                  </svg>
-                </div>
-                <div>
-                  <h4>Personalized Assessment &amp; Check-Ins</h4>
-                  <p>Every new member receives a 1-on-1 movement screen, body composition check, and 4-week starter roadmap.</p>
-                </div>
-              </div>
+        <div class="menu-grid" id="menuGrid" aria-live="polite">
+          <!-- Populated cleanly by script.js -->
+        </div>
+      </div>
+    </section>
 
-              <div class="feature-item">
-                <div class="feature-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="12" cy="12" r="10" />
-                    <polyline points="12 6 12 12 16 14" />
-                  </svg>
-                </div>
-                <div>
-                  <h4>Clean Locker Rooms &amp; Fuel Bar</h4>
-                  <p>Sanitized showers, digital day lockers, filtered hydration stations, and post-workout protein shakes.</p>
-                </div>
+    <!-- Craft & Ingredients Section -->
+    <section class="section craft-section" id="craft">
+      <div class="container craft-grid">
+        <div class="craft-artwork">
+          <img
+            src="assets/sourdough-craft.svg"
+            alt="Bake&amp;Bite wild levain starter jar, stone-milled flour sack, and hand-scored sourdough loaf"
+            width="640"
+            height="480"
+          />
+        </div>
+
+        <div class="craft-content">
+          <span class="section-kicker light">Our Baking Philosophy</span>
+          <h2>Patient dough, honest butter, crackling crust.</h2>
+          <p class="craft-intro">
+            We never rush fermentation or use commercial dough conditioners. Every loaf and laminated pastry
+            starts with organic stone-milled regional grain, spring water, sea salt, and our 11-year-old wild starter.
+          </p>
+
+          <div class="craft-pillars">
+            <article class="pillar-card">
+              <div class="pillar-num">01</div>
+              <div>
+                <h3>Stone-Milled Heritage Flour</h3>
+                <p>Freshly milled Red Fife and Khorasan wheat retain natural germ oils, giving our crumb a warm honeyed aroma.</p>
               </div>
-            </div>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-num">02</div>
+              <div>
+                <h3>Three-Day Lamination</h3>
+                <p>Croissant dough rests over 72 hours with 84% butterfat sheets for gossamer honeycomb layers and crisp shatter.</p>
+              </div>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-num">03</div>
+              <div>
+                <h3>Seasonal Market Fruit</h3>
+                <p>Tarts and galettes shift every month with orchard berries, roasted figs, blood orange curd, and toasted nuts.</p>
+              </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Class Schedule Section -->
-    <section class="section" id="schedule">
+    <!-- Oven Schedule Section -->
+    <section class="section schedule-section" id="schedule">
       <div class="container">
-        <div class="section-header centered reveal">
-          <span class="eyebrow">Weekly Timetable</span>
-          <h2>Group Class Schedule</h2>
+        <div class="section-header-center">
+          <span class="section-kicker">Catch It Warm</span>
+          <h2>Daily Oven Schedule</h2>
           <p class="section-subtitle">
-            Filter by day to plan your training week. All group sessions are capped at 16 athletes for hands-on coaching form cues.
+            We bake in four focused waves throughout the day so you can always time your visit for warm crust and melted chocolate.
           </p>
-        </div>
-
-        <div class="schedule-controls" role="tablist" aria-label="Filter schedule by day">
-          <button class="day-btn active" data-day="all" type="button">All Days</button>
-          <button class="day-btn" data-day="mon" type="button">Monday</button>
-          <button class="day-btn" data-day="tue" type="button">Tuesday</button>
-          <button class="day-btn" data-day="wed" type="button">Wednesday</button>
-          <button class="day-btn" data-day="thu" type="button">Thursday</button>
-          <button class="day-btn" data-day="fri" type="button">Friday</button>
-          <button class="day-btn" data-day="sat" type="button">Saturday</button>
         </div>
 
         <div class="schedule-grid" id="scheduleGrid">
-          <!-- Populated dynamically by script.js -->
+          <article class="schedule-card" data-hour="6.5">
+            <div class="schedule-top">
+              <span class="schedule-time">6:30 AM</span>
+              <span class="batch-status">Morning Wave</span>
+            </div>
+            <h3>Butter Viennoiserie</h3>
+            <p>Classic croissants, pain au chocolat, brown-butter cardamom knots, and kouign-amann pull straight onto cooling racks.</p>
+            <span class="schedule-tag">Pairs with house espresso</span>
+          </article>
+
+          <article class="schedule-card" data-hour="8.5">
+            <div class="schedule-top">
+              <span class="schedule-time">8:30 AM</span>
+              <span class="batch-status">Hearth Drop</span>
+            </div>
+            <h3>Country &amp; Seeded Sourdough</h3>
+            <p>Blistered country boules, toasted sesame &amp; flax batards, and olive-rosemary loaves emerge singing from the steam deck.</p>
+            <span class="schedule-tag">36h wild levain</span>
+          </article>
+
+          <article class="schedule-card" data-hour="11.5">
+            <div class="schedule-top">
+              <span class="schedule-time">11:30 AM</span>
+              <span class="batch-status">Lunch Bake</span>
+            </div>
+            <h3>Savory Focaccia &amp; Brioche</h3>
+            <p>Sea-salt heirloom tomato focaccia slabs, caramelized onion galettes, and soft milk-bread buns for midday sandwiches.</p>
+            <span class="schedule-tag">Extra-virgin olive oil</span>
+          </article>
+
+          <article class="schedule-card" data-hour="14.5">
+            <div class="schedule-top">
+              <span class="schedule-time">2:30 PM</span>
+              <span class="batch-status">Sweet Hour</span>
+            </div>
+            <h3>Afternoon Tarts &amp; Babka</h3>
+            <p>Pistachio raspberry tarts, charred lemon meringue, and warm chocolate-hazelnut babka slices for afternoon coffee.</p>
+            <span class="schedule-tag">Limited small batch</span>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Membership Section -->
-    <section class="section section-alt" id="membership">
+    <!-- Tasting Boxes & Custom Cakes Section -->
+    <section class="section boxes-section" id="boxes">
       <div class="container">
-        <div class="section-header centered reveal">
-          <span class="eyebrow">Flexible Memberships</span>
-          <h2>Transparent Plans. Zero Hidden Fees.</h2>
-          <p class="section-subtitle">
-            Choose the training access that fits your routine. Switch to annual billing to save 20% every month.
-          </p>
-        </div>
+        <div class="boxes-showcase">
+          <div class="showcase-media">
+            <img
+              src="assets/pastry-showcase.svg"
+              alt="Pistachio berry celebration cake on ceramic stand alongside Bake&amp;Bite curated pastry tasting box"
+              width="640"
+              height="460"
+            />
+          </div>
 
-        <div style="text-align: center;">
-          <div class="billing-toggle" role="group" aria-label="Billing cycle">
-            <button class="billing-option active" data-billing="monthly" type="button">Monthly</button>
-            <button class="billing-option" data-billing="annual" type="button">Annual (Save 20%)</button>
+          <div class="showcase-details">
+            <span class="section-kicker">Share The Table</span>
+            <h2>Curated Bake&amp;Bite Boxes</h2>
+            <p>
+              Hosting brunch, thanking a team, or stocking your weekend kitchen? Reserve our ribbon-tied tasting boxes ready for pickup.
+            </p>
+
+            <div class="box-cards">
+              <article class="box-offer">
+                <div>
+                  <h3>The Morning Pastry Box (6 pcs)</h3>
+                  <p>2 Butter Croissants, 2 Pain au Chocolat, 1 Cardamom Knot, 1 Berry Danish.</p>
+                </div>
+                <div class="box-action">
+                  <span class="price">$24</span>
+                  <button type="button" class="btn btn-primary btn-sm add-box-btn" data-id="morning-box">
+                    Add Box
+                  </button>
+                </div>
+              </article>
+
+              <article class="box-offer">
+                <div>
+                  <h3>Weekend Bread Share</h3>
+                  <p>1 Country Sourdough Boule, 1 Seeded Rye Batard, and cultured sea-salt butter tub.</p>
+                </div>
+                <div class="box-action">
+                  <span class="price">$19</span>
+                  <button type="button" class="btn btn-outline btn-sm add-box-btn" data-id="bread-share">
+                    Add Box
+                  </button>
+                </div>
+              </article>
+            </div>
           </div>
         </div>
 
-        <div class="pricing-grid">
-          <article class="plan-card reveal">
-            <h3 class="plan-name">Essential Floor</h3>
-            <p class="plan-desc">Full open-gym access to strength racks, machines, and cardio floor.</p>
-            <div class="plan-price">
-              <span class="plan-currency">$</span>
-              <span class="plan-amount" data-monthly="39" data-annual="31">39</span>
-              <span class="plan-period">/ month</span>
-            </div>
-            <ul class="plan-features">
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                Unlimited open gym access (5:30 AM – 10:30 PM)
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                Initial fitness &amp; posture assessment
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                Locker rooms, showers &amp; free Wi-Fi
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                No long-term cancellation lock-in
-              </li>
-            </ul>
-            <button class="btn btn-outline choose-plan-btn" data-plan="Essential Floor" type="button">Choose Essential</button>
-          </article>
-
-          <article class="plan-card popular reveal">
-            <span class="popular-pill">Most Popular</span>
-            <h3 class="plan-name">Performance Pro</h3>
-            <p class="plan-desc">Open gym plus unlimited group HIIT, strength, and mobility classes.</p>
-            <div class="plan-price">
-              <span class="plan-currency">$</span>
-              <span class="plan-amount" data-monthly="69" data-annual="55">69</span>
-              <span class="plan-period">/ month</span>
-            </div>
-            <ul class="plan-features">
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                Everything in Essential Floor
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                Unlimited group classes (Strength, HIIT, Yoga)
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                Monthly InBody scan &amp; macro guide
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                2 guest passes per month for friends
-              </li>
-            </ul>
-            <button class="btn btn-primary choose-plan-btn" data-plan="Performance Pro" type="button">Join Performance Pro</button>
-          </article>
-
-          <article class="plan-card reveal">
-            <h3 class="plan-name">Elite Coaching</h3>
-            <p class="plan-desc">Dedicated 1-on-1 personal training, custom programming, and nutrition.</p>
-            <div class="plan-price">
-              <span class="plan-currency">$</span>
-              <span class="plan-amount" data-monthly="149" data-annual="119">149</span>
-              <span class="plan-period">/ month</span>
-            </div>
-            <ul class="plan-features">
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                Everything in Performance Pro
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                4 private 1-on-1 coaching sessions / month
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                Custom workout &amp; meal habit blueprint
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                Priority recovery studio &amp; locker access
-              </li>
-            </ul>
-            <button class="btn btn-outline choose-plan-btn" data-plan="Elite Coaching" type="button">Apply For Coaching</button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Coaches Section -->
-    <section class="section" id="coaches">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Coaching Team</span>
-          <h2>Guided By Certified Experts</h2>
-          <p class="section-subtitle">
-            Real accountability from coaches who know your name, your lifting numbers, and your long-term health goals.
-          </p>
-        </div>
-
-        <div class="coaches-grid">
-          <article class="coach-card reveal">
-            <div class="coach-avatar">S</div>
-            <span class="coach-role">Founder &amp; Head Strength Coach</span>
-            <h3>Susmita Sharma</h3>
+        <!-- Custom Celebration Cake Inquiry Form -->
+        <div class="custom-cake-panel" id="custom-cake">
+          <div class="cake-copy">
+            <span class="section-kicker">Celebrations &amp; Events</span>
+            <h2>Order a Custom Cake</h2>
             <p>
-              Certified strength &amp; conditioning specialist with 9+ years coaching barbell mechanics, women's strength transformations, and athletic longevity.
+              From pistachio-raspberry layer cakes to rustic tiramisu sheets and pastry platters, our pastry chefs craft bespoke centerpieces with 48 hours&rsquo; notice.
             </p>
-          </article>
-
-          <article class="coach-card reveal">
-            <div class="coach-avatar">A</div>
-            <span class="coach-role">Metabolic Conditioning Lead</span>
-            <h3>Aarav Verma</h3>
-            <p>
-              Former collegiate sprinter specializing in HIIT energy systems, sled conditioning, and sustainable fat-loss programming.
-            </p>
-          </article>
-
-          <article class="coach-card reveal">
-            <div class="coach-avatar">M</div>
-            <span class="coach-role">Mobility &amp; Recovery Specialist</span>
-            <h3>Maya Thapa</h3>
-            <p>
-              200-RYT yoga instructor and corrective exercise coach focused on shoulder/hip mobility, core stability, and active recovery.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Free Trial & Contact Section -->
-    <section class="section section-alt" id="join">
-      <div class="container">
-        <div class="contact-grid">
-          <div class="reveal">
-            <span class="eyebrow">Start Today</span>
-            <h2>Book Your 3-Day Free Trial Pass</h2>
-            <p class="section-subtitle">
-              Step onto the floor, meet our coaches, and test any group class before committing. Fill out the pass request and we will reserve your spot.
-            </p>
-
-            <div class="contact-cards">
-              <div class="info-box">
-                <strong>Gym Hours</strong>
-                <p>Monday – Saturday: 5:30 AM – 10:30 PM<br />Sunday: 7:00 AM – 6:00 PM</p>
-              </div>
-              <div class="info-box">
-                <strong>Location</strong>
-                <p>248 Athletic Avenue, Fitness Plaza, Level 2</p>
-              </div>
-              <div class="info-box">
-                <strong>Direct Desk</strong>
-                <p>hello@susmitafitness.com &bull; +1 (555) 234-8890</p>
-              </div>
-            </div>
+            <ul class="cake-highlights">
+              <li>Custom inscriptions &amp; pressed seasonal florals</li>
+              <li>Gluten-friendly almond sponge &amp; vegan dark ganache options</li>
+              <li>Complimentary tasting note consultation for weddings</li>
+            </ul>
           </div>
 
-          <form class="trial-form-card reveal" id="trialForm">
-            <div class="form-grid">
-              <div class="form-group">
-                <label for="fullName">Full Name</label>
-                <input id="fullName" name="fullName" type="text" placeholder="Your full name" required />
+          <form class="cake-form" id="cakeForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="cakeName">Your Name</label>
+                <input id="cakeName" name="name" type="text" placeholder="Maya Lin" required />
               </div>
-              <div class="form-group">
-                <label for="phone">Phone Number</label>
-                <input id="phone" name="phone" type="tel" placeholder="+1 (555) 000-0000" required />
-              </div>
-              <div class="form-group full">
-                <label for="email">Email Address</label>
-                <input id="email" name="email" type="email" placeholder="you@example.com" required />
-              </div>
-              <div class="form-group">
-                <label for="goal">Primary Fitness Goal</label>
-                <select id="goal" name="goal">
-                  <option value="Strength & Muscle">Strength &amp; Muscle Gain</option>
-                  <option value="Fat Loss & Conditioning">Fat Loss &amp; Conditioning</option>
-                  <option value="Mobility & Fitness">General Fitness &amp; Mobility</option>
-                  <option value="Personal Training">1-on-1 Personal Coaching</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="planInterest">Interested Plan</label>
-                <select id="planInterest" name="planInterest">
-                  <option value="3-Day Free Trial">3-Day Free Trial Only</option>
-                  <option value="Essential Floor">Essential Floor ($39/mo)</option>
-                  <option value="Performance Pro">Performance Pro ($69/mo)</option>
-                  <option value="Elite Coaching">Elite Coaching ($149/mo)</option>
-                </select>
-              </div>
-              <div class="form-group full">
-                <label for="notes">Preferred Visit Time or Notes (Optional)</label>
-                <textarea id="notes" name="notes" rows="3" placeholder="Morning or evening workout preference, any injuries, etc."></textarea>
-              </div>
-              <div class="form-group full">
-                <button type="submit" class="btn btn-primary" style="width: 100%;">
-                  Reserve My Free Pass
-                </button>
+              <div class="field">
+                <label for="cakeEmail">Email Address</label>
+                <input id="cakeEmail" name="email" type="email" placeholder="maya@example.com" required />
               </div>
             </div>
-            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="cakeFlavor">Signature Flavor</label>
+                <select id="cakeFlavor" name="flavor" required>
+                  <option value="Pistachio &amp; Raspberry Cream">Pistachio &amp; Raspberry Cream</option>
+                  <option value="Valrhona Dark Chocolate &amp; Espresso">Valrhona Dark Chocolate &amp; Espresso</option>
+                  <option value="Meyer Lemon &amp; Elderflower">Meyer Lemon &amp; Elderflower</option>
+                  <option value="Burnt Honey &amp; Roasted Fig">Burnt Honey &amp; Roasted Fig</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="cakeSize">Size / Servings</label>
+                <select id="cakeSize" name="size" required>
+                  <option value="6-inch (8-10 guests) - $58">6&Prime; (8&ndash;10 guests) &middot; $58</option>
+                  <option value="8-inch (14-18 guests) - $82">8&Prime; (14&ndash;18 guests) &middot; $82</option>
+                  <option value="Two-Tier (30+ guests) - $165">Two-Tier (30+ guests) &middot; $165</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="cakeDate">Pickup Date</label>
+                <input id="cakeDate" name="date" type="date" required />
+              </div>
+              <div class="field">
+                <label for="cakeNotes">Inscription or Dietary Notes</label>
+                <input id="cakeNotes" name="notes" type="text" placeholder="Happy 30th! Nut-free optional" />
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Request Custom Cake</button>
+            <div class="form-feedback" id="cakeFeedback" role="status" aria-live="polite"></div>
           </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Testimonials Strip -->
+    <section class="section visit-section" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-card">
+          <span class="section-kicker">Come Say Hello</span>
+          <h2>Visit Bake&amp;Bite</h2>
+          <p>
+            Follow the smell of caramelized butter down Maplewood Corner. Grab a warm stool by the window or pre-order online to breeze straight to the pickup shelf.
+          </p>
+
+          <dl class="visit-info">
+            <div>
+              <dt>Bakery Address</dt>
+              <dd>248 Maplewood Lane, Artisan Quarter</dd>
+            </div>
+            <div>
+              <dt>Opening Hours</dt>
+              <dd>Tue&ndash;Fri: 6:30 AM &ndash; 5:00 PM &middot; Sat&ndash;Sun: 7:00 AM &ndash; 4:00 PM (Mon Closed)</dd>
+            </div>
+            <div>
+              <dt>Phone &amp; Wholesale</dt>
+              <dd>(555) 284-9120 &middot; hello@bakeandbite.bakery</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="reviews-column">
+          <blockquote class="review-card">
+            <p>&ldquo;The cardamom knot at 6:45 AM is pure magic &mdash; crisp sugar edges, tender brioche center, and zero shortcuts.&rdquo;</p>
+            <footer>&mdash; Elena R., Neighborhood Regular</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <p>&ldquo;Ordered the Pistachio &amp; Raspberry cake for my sister&rsquo;s brunch. Not overly sweet, unforgettable crumb, and looked like a painting.&rdquo;</p>
+            <footer>&mdash; Daniel K., Custom Cake Client</footer>
+          </blockquote>
         </div>
       </div>
     </section>
@@ -498,31 +427,92 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="container">
-      <div class="footer-top">
-        <a href="#home" class="brand">
-          <img src="assets/logo.svg" alt="Susmita Fitness Gym Logo" class="brand-logo" width="42" height="42" />
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-logo-link">
+          <img src="assets/logo.svg" alt="Bake&amp;Bite Seal" width="44" height="44" />
           <div class="brand-text">
-            <span class="brand-name">Susmita <span>Fitness</span></span>
-            <span class="brand-tagline">Strength &amp; Performance Gym</span>
+            <span class="brand-name light">Bake<span>&amp;</span>Bite</span>
+            <span class="brand-tagline light">Crafted Fresh Every Dawn</span>
           </div>
         </a>
+        <p>Small-batch sourdough, hand-laminated pastries, and seasonal celebration cakes.</p>
+      </div>
 
-        <ul class="footer-links">
-          <li><a href="#programs">Programs</a></li>
-          <li><a href="#facilities">Facilities</a></li>
-          <li><a href="#schedule">Schedule</a></li>
-          <li><a href="#membership">Membership</a></li>
-          <li><a href="#join">Free Trial</a></li>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#menu">Daily Menu</a></li>
+          <li><a href="#craft">Our Ingredients</a></li>
+          <li><a href="#schedule">Oven Schedule</a></li>
+          <li><a href="#custom-cake">Custom Cakes</a></li>
         </ul>
       </div>
 
-      <div class="footer-bottom">
-        <span>&copy; <span id="year"></span> Susmita Fitness Gym. All rights reserved.</span>
-        <span>Train Hard. Recover Smart. Stay Consistent.</span>
+      <div class="footer-newsletter">
+        <h4>Seasonal Bake Club</h4>
+        <p>Get monthly tart drops and holiday pre-order windows straight to your inbox.</p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <label for="newsletterEmail" class="sr-only">Email address</label>
+          <input id="newsletterEmail" type="email" placeholder="you@example.com" required />
+          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+        </form>
+        <p class="newsletter-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
       </div>
     </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; <span id="currentYear">2026</span> Bake&amp;Bite Bakery. All rights reserved.</span>
+      <span>Baked with stone-milled grain &amp; cultured butter.</span>
+    </div>
   </footer>
+
+  <!-- Slide-Over Pre-Order Bag Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside
+    class="bag-drawer"
+    id="bagDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="bagDrawerTitle"
+    hidden
+  >
+    <div class="drawer-header">
+      <div>
+        <h2 id="bagDrawerTitle">Your Pre-Order Bag</h2>
+        <p class="drawer-sub">Skip the morning queue &mdash; pickup warm at the counter.</p>
+      </div>
+      <button type="button" class="icon-close" id="closeBagBtn" aria-label="Close order bag">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="bagItems">
+      <!-- Populated by script.js -->
+    </div>
+
+    <div class="drawer-footer" id="bagFooter">
+      <div class="pickup-slot">
+        <label for="pickupWindow">Pickup Window</label>
+        <select id="pickupWindow">
+          <option value="Today &middot; 7:30 AM - 8:30 AM">Today &middot; 7:30 AM &ndash; 8:30 AM</option>
+          <option value="Today &middot; 9:30 AM - 10:30 AM">Today &middot; 9:30 AM &ndash; 10:30 AM</option>
+          <option value="Today &middot; 12:30 PM - 1:30 PM">Today &middot; 12:30 PM &ndash; 1:30 PM</option>
+          <option value="Tomorrow &middot; 7:00 AM - 8:00 AM">Tomorrow &middot; 7:00 AM &ndash; 8:00 AM</option>
+        </select>
+      </div>
+
+      <div class="bag-totals">
+        <span>Subtotal</span>
+        <strong id="bagSubtotal">$0.00</strong>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-full" id="checkoutBtn">
+        Confirm Counter Pre-Order
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>

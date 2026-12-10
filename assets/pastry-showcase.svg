@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <defs>
+    <linearGradient id="showcaseBg" x1="0" y1="0" x2="640" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6EBDD" />
+      <stop offset="100%" stop-color="#E7D3BC" />
+    </linearGradient>
+    <filter id="standShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#331C11" flood-opacity="0.2" />
+    </filter>
+  </defs>
+
+  <rect width="640" height="460" rx="24" fill="url(#showcaseBg)" />
+  <circle cx="520" cy="95" r="120" fill="#FFF8EE" opacity="0.5" />
+
+  <!-- Ceramic Cake Stand (center-left) -->
+  <g filter="url(#standShadow)" transform="translate(88, 126)">
+    <!-- Stand base -->
+    <path d="M98 214 L152 214 L138 256 L168 268 L82 268 L112 256 Z" fill="#FBF8F3" stroke="#DAC6AE" stroke-width="2" />
+    <ellipse cx="125" cy="212" rx="112" ry="22" fill="#FFFDF9" stroke="#D8C2A8" stroke-width="2" />
+
+    <!-- Layered Pistachio Berry Celebration Cake -->
+    <rect x="44" y="106" width="162" height="96" rx="18" fill="#F7E4C8" />
+    <!-- Pistachio buttercream frosting -->
+    <rect x="40" y="96" width="170" height="104" rx="20" fill="#B5C79B" />
+    <path d="M40 132 Q82 142 125 132 Q168 122 210 132" stroke="#F8F1E3" stroke-width="5" opacity="0.7" />
+    <!-- White ganache drips -->
+    <path d="M44 102 C44 90, 206 90, 206 102 L206 118 C196 132, 186 112, 174 124 C162 138, 152 114, 138 128 C124 142, 112 112, 98 124 C84 136, 72 114, 58 122 C48 128, 44 114, 44 102 Z" fill="#FFF9F0" />
+    <!-- Top berries & pistachios -->
+    <circle cx="94" cy="88" r="12" fill="#A92C3E" />
+    <circle cx="122" cy="84" r="13" fill="#BF364A" />
+    <circle cx="148" cy="88" r="11.5" fill="#9A2435" />
+    <circle cx="106" cy="96" r="7" fill="#3B4E7A" />
+    <circle cx="138" cy="96" r="7" fill="#3B4E7A" />
+    <ellipse cx="76" cy="96" rx="6" ry="3.5" transform="rotate(-25 76 96)" fill="#6C8B52" />
+    <ellipse cx="168" cy="96" rx="6" ry="3.5" transform="rotate(20 168 96)" fill="#6C8B52" />
+  </g>
+
+  <!-- Gift Tasting Box (right) -->
+  <g filter="url(#standShadow)" transform="translate(344, 178)">
+    <!-- Kraft bakery box -->
+    <rect x="16" y="48" width="212" height="148" rx="16" fill="#D4A676" />
+    <rect x="26" y="58" width="192" height="128" rx="10" fill="#FBF5EB" />
+
+    <!-- 4 Mini pastries inside the box -->
+    <!-- Top-left: Pain au chocolat -->
+    <g transform="translate(38, 70)">
+      <rect width="78" height="48" rx="14" fill="#CE7939" />
+      <line x1="18" y1="8" x2="18" y2="40" stroke="#7E3914" stroke-width="2.5" />
+      <line x1="60" y1="8" x2="60" y2="40" stroke="#7E3914" stroke-width="2.5" />
+      <circle cx="28" cy="40" r="4" fill="#442416" />
+      <circle cx="50" cy="40" r="4" fill="#442416" />
+    </g>
+    <!-- Top-right: Lemon meringue tart -->
+    <g transform="translate(132, 68)">
+      <circle cx="36" cy="26" r="24" fill="#C98744" />
+      <circle cx="36" cy="26" r="19" fill="#F5D25B" />
+      <path d="M24 26 Q36 10 48 26 Q36 42 24 26 Z" fill="#FFFDF8" />
+    </g>
+    <!-- Bottom-left: Chocolate babka -->
+    <g transform="translate(38, 128)">
+      <rect width="78" height="44" rx="12" fill="#9C4E22" />
+      <path d="M12 22 Q28 8 42 22 Q56 36 68 22" stroke="#3D1F13" stroke-width="5" stroke-linecap="round" />
+    </g>
+    <!-- Bottom-right: Berry Danish -->
+    <g transform="translate(132, 126)">
+      <rect x="6" y="4" width="60" height="44" rx="12" fill="#DF954D" />
+      <rect x="16" y="12" width="40" height="28" rx="8" fill="#FFF7EA" />
+      <circle cx="36" cy="26" r="9" fill="#A92C3E" />
+    </g>
+
+    <!-- Baker's twine & Bake&Bite tag -->
+    <line x1="122" y1="48" x2="122" y2="196" stroke="#A63A46" stroke-width="3" stroke-dasharray="6 4" />
+    <rect x="84" y="18" width="76" height="32" rx="8" fill="#2C1A12" />
+    <text x="122" y="38" text-anchor="middle" fill="#F6D5A8" font-family="Georgia, serif" font-size="11" font-weight="bold">Bake&amp;Bite</text>
+  </g>
+</svg>

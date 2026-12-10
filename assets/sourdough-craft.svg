@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="craftBg" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#362117" />
+      <stop offset="100%" stop-color="#22130D" />
+    </linearGradient>
+    <linearGradient id="bench" x1="0" y1="300" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A5432" />
+      <stop offset="100%" stop-color="#5B331B" />
+    </linearGradient>
+    <filter id="craftShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#0E0704" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <rect width="640" height="480" rx="24" fill="url(#craftBg)" />
+  <!-- Warm oven glow -->
+  <ellipse cx="320" cy="140" rx="240" ry="130" fill="#D97A43" opacity="0.16" />
+
+  <!-- Rustic workbench -->
+  <rect x="0" y="292" width="640" height="188" fill="url(#bench)" />
+  <line x1="0" y1="292" x2="640" y2="292" stroke="#B67A4F" stroke-width="2.5" opacity="0.55" />
+
+  <!-- Flour cloud dusted across workbench -->
+  <ellipse cx="330" cy="368" rx="210" ry="54" fill="#FBF4EA" opacity="0.18" />
+  <ellipse cx="350" cy="362" rx="140" ry="34" fill="#FBF4EA" opacity="0.22" />
+
+  <!-- Wild Levain Glass Jar (left) -->
+  <g filter="url(#craftShadow)" transform="translate(86, 152)">
+    <!-- Jar body -->
+    <rect x="14" y="34" width="96" height="148" rx="20" fill="#F9F4EC" fill-opacity="0.22" stroke="#E7D8C5" stroke-width="2.5" />
+    <!-- Active starter inside -->
+    <path d="M18 98 Q42 88 62 96 Q84 104 106 94 L106 168 Q106 178 96 178 L28 178 Q18 178 18 168 Z" fill="#EFE0C6" opacity="0.92" />
+    <!-- Fermentation bubbles -->
+    <circle cx="42" cy="126" r="4.5" fill="#C7AD8B" opacity="0.55" />
+    <circle cx="72" cy="144" r="6" fill="#C7AD8B" opacity="0.45" />
+    <circle cx="56" cy="158" r="3.5" fill="#C7AD8B" opacity="0.55" />
+    <circle cx="84" cy="118" r="3" fill="#C7AD8B" opacity="0.5" />
+    <!-- Rubber band marker -->
+    <rect x="13" y="122" width="98" height="6" rx="3" fill="#D97A43" />
+    <!-- Lid -->
+    <rect x="20" y="14" width="84" height="22" rx="7" fill="#C98A54" stroke="#EBC094" stroke-width="1.5" />
+    <!-- Tag -->
+    <rect x="34" y="54" width="56" height="26" rx="5" fill="#FBF6EE" />
+    <line x1="42" y1="64" x2="82" y2="64" stroke="#5B331B" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="48" y1="72" x2="76" y2="72" stroke="#C86D3B" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  <!-- Stone-Milled Flour Sack (right back) -->
+  <g filter="url(#craftShadow)" transform="translate(428, 128)">
+    <path d="M24 38 Q72 26 120 38 L134 176 Q134 190 116 190 L28 190 Q10 190 10 176 Z" fill="#EFE3D0" />
+    <path d="M24 38 Q72 52 120 38" stroke="#CBB79B" stroke-width="2.5" />
+    <path d="M36 22 Q72 10 108 22 L116 38 L28 38 Z" fill="#E3D2BA" />
+    <!-- Sack stamp -->
+    <circle cx="72" cy="112" r="30" stroke="#8C4B27" stroke-width="2" stroke-dasharray="4 3" />
+    <path d="M72 92 L72 132 M62 104 Q72 96 82 104 M60 118 Q72 110 84 118" stroke="#8C4B27" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  <!-- Center Scored Sourdough Loaf & Baker's Lame -->
+  <g filter="url(#craftShadow)" transform="translate(216, 232)">
+    <ellipse cx="122" cy="108" rx="112" ry="68" fill="#B55E2A" />
+    <ellipse cx="122" cy="98" rx="102" ry="56" fill="#D58242" />
+    <!-- Flour blanket -->
+    <ellipse cx="114" cy="86" rx="78" ry="38" fill="#FAF0E2" opacity="0.52" />
+    <!-- Signature leaf score -->
+    <path d="M56 96 Q122 54 188 94" stroke="#6E2F11" stroke-width="4" stroke-linecap="round" />
+    <path d="M58 94 Q122 50 186 91" stroke="#F8E7D2" stroke-width="6" stroke-linecap="round" opacity="0.88" />
+    <path d="M84 74 L94 84 M112 66 L118 78 M142 68 L146 80" stroke="#8E431B" stroke-width="2.2" stroke-linecap="round" />
+  </g>
+
+  <!-- Wooden Rolling Pin & Whisk accents -->
+  <g transform="translate(242, 404) rotate(-5)">
+    <rect x="28" y="8" width="166" height="24" rx="10" fill="#D49A64" />
+    <rect x="0" y="14" width="28" height="12" rx="6" fill="#9E6238" />
+    <rect x="194" y="14" width="28" height="12" rx="6" fill="#9E6238" />
+  </g>
+
+  <!-- Floating golden flour particles -->
+  <circle cx="240" cy="196" r="2.2" fill="#F9EFE2" opacity="0.6" />
+  <circle cx="288" cy="172" r="1.6" fill="#F9EFE2" opacity="0.5" />
+  <circle cx="364" cy="188" r="2.4" fill="#F9EFE2" opacity="0.65" />
+  <circle cx="402" cy="216" r="1.5" fill="#F9EFE2" opacity="0.5" />
+</svg>
