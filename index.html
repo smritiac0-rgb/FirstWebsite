@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Susmita Fitness Gym — Strength training, functional conditioning, personal coaching, and recovery classes built for every fitness level."
+  />
+  <title>Susmita Fitness Gym | Strength, Conditioning &amp; Coaching</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Susmita Fitness Gym Home">
+        <img src="assets/logo.svg" alt="Susmita Fitness Gym Logo" class="brand-logo" width="44" height="44" />
+        <div class="brand-text">
+          <span class="brand-name">Susmita <span>Fitness</span></span>
+          <span class="brand-tagline">Strength &amp; Performance Gym</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#membership">Membership</a></li>
+          <li><a href="#coaches">Coaches</a></li>
+          <li><a href="#join">Free Trial</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#membership" class="btn btn-outline btn-sm">View Plans</a>
+        <a href="#join" class="btn btn-primary btn-sm">Start Free Trial</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="assets/hero-gym.jpg" alt="Susmita Fitness Gym interior with squat racks and Olympic barbells" />
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            Open Daily 5:30 AM – 10:30 PM
+          </div>
+          <h1>
+            Build Unbreakable <span class="highlight">Strength</span> Every Single Day
+          </h1>
+          <p class="hero-lead">
+            Welcome to <strong>Susmita Fitness Gym</strong> — a high-performance training ground combining Olympic lifting zones, metabolic conditioning, and dedicated personal coaching for beginners and athletes alike.
+          </p>
+          <div class="hero-cta">
+            <a href="#join" class="btn btn-primary">
+              Claim 3-Day Free Pass
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#programs" class="btn btn-outline">Explore Training Programs</a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <div class="stat-value">12,000<span>+</span></div>
+              <div class="stat-label">Sq. Ft. Training Floor</div>
+            </div>
+            <div>
+              <div class="stat-value">25<span>+</span></div>
+              <div class="stat-label">Weekly Group Classes</div>
+            </div>
+            <div>
+              <div class="stat-value">100<span>%</span></div>
+              <div class="stat-label">Certified Coaching Staff</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Training Disciplines</span>
+          <h2>Programs Engineered For Real Results</h2>
+          <p class="section-subtitle">
+            Whether your goal is fat loss, lean muscle hypertrophy, athletic speed, or pain-free mobility, our structured tracks meet you where you start.
+          </p>
+        </div>
+
+        <div class="programs-grid">
+          <article class="program-card reveal">
+            <div class="program-media">
+              <img src="assets/hero-gym.jpg" alt="Strength and Hypertrophy Lifting Zone" loading="lazy" />
+              <span class="program-tag">Strength</span>
+            </div>
+            <div class="program-body">
+              <h3>Strength &amp; Hypertrophy</h3>
+              <p>
+                Progressive barbell training, calibrated plates, power racks, and plate-loaded machines designed to build durable muscle and raw power.
+              </p>
+              <div class="program-meta">
+                <span>Level: <strong>All Levels</strong></span>
+                <span><strong>60 Min</strong> Sessions</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="program-card reveal">
+            <div class="program-media">
+              <img src="assets/training-zone.jpg" alt="Functional HIIT Conditioning Turf Track" loading="lazy" />
+              <span class="program-tag">Conditioning</span>
+            </div>
+            <div class="program-body">
+              <h3>HIIT &amp; Functional Turf</h3>
+              <p>
+                High-energy sled pushes, kettlebell complexes, battle ropes, and interval circuits that torch calories and skyrocket cardiovascular stamina.
+              </p>
+              <div class="program-meta">
+                <span>Level: <strong>Intermediate+</strong></span>
+                <span><strong>45 Min</strong> Burn</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="program-card reveal">
+            <div class="program-media">
+              <img src="assets/studio-mobility.jpg" alt="Mobility and Recovery Studio Space" loading="lazy" />
+              <span class="program-tag">Recovery</span>
+            </div>
+            <div class="program-body">
+              <h3>Mobility, Yoga &amp; Core</h3>
+              <p>
+                Guided joint mobility, breathwork, core stabilization, and active recovery sessions to keep your posture strong and injury-free.
+              </p>
+              <div class="program-meta">
+                <span>Level: <strong>Beginner Friendly</strong></span>
+                <span><strong>50 Min</strong> Flow</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities / About Section -->
+    <section class="section section-alt" id="facilities">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <img src="assets/training-zone.jpg" alt="Functional conditioning floor at Susmita Fitness Gym" loading="lazy" />
+            <div class="about-badge-card">
+              <div>
+                <strong>Zero Crowd Wait Times</strong>
+                <span>8 competition squat racks &amp; full dumbbell runs up to 50 kg</span>
+              </div>
+              <img src="assets/logo.svg" alt="" width="44" height="44" aria-hidden="true" />
+            </div>
+          </div>
+
+          <div class="reveal">
+            <span class="eyebrow">Why Susmita Fitness Gym</span>
+            <h2>Built By Lifters. Designed For Community.</h2>
+            <p class="section-subtitle">
+              Founded by Head Coach Susmita, our gym bridges the gap between serious strength equipment and a welcoming, ego-free environment where every member is coached properly.
+            </p>
+
+            <div class="feature-list">
+              <div class="feature-item">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6.5 6.5h11M6.5 17.5h11M4 10v4M20 10v4M7 8v8M17 8v8" />
+                  </svg>
+                </div>
+                <div>
+                  <h4>Pro-Grade Iron &amp; Cardio</h4>
+                  <p>Competition-spec barbells, turf sled lanes, Assault bikes, Concept2 rowers, and ergonomic cable stations.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </div>
+                <div>
+                  <h4>Personalized Assessment &amp; Check-Ins</h4>
+                  <p>Every new member receives a 1-on-1 movement screen, body composition check, and 4-week starter roadmap.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </div>
+                <div>
+                  <h4>Clean Locker Rooms &amp; Fuel Bar</h4>
+                  <p>Sanitized showers, digital day lockers, filtered hydration stations, and post-workout protein shakes.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Class Schedule Section -->
+    <section class="section" id="schedule">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Weekly Timetable</span>
+          <h2>Group Class Schedule</h2>
+          <p class="section-subtitle">
+            Filter by day to plan your training week. All group sessions are capped at 16 athletes for hands-on coaching form cues.
+          </p>
+        </div>
+
+        <div class="schedule-controls" role="tablist" aria-label="Filter schedule by day">
+          <button class="day-btn active" data-day="all" type="button">All Days</button>
+          <button class="day-btn" data-day="mon" type="button">Monday</button>
+          <button class="day-btn" data-day="tue" type="button">Tuesday</button>
+          <button class="day-btn" data-day="wed" type="button">Wednesday</button>
+          <button class="day-btn" data-day="thu" type="button">Thursday</button>
+          <button class="day-btn" data-day="fri" type="button">Friday</button>
+          <button class="day-btn" data-day="sat" type="button">Saturday</button>
+        </div>
+
+        <div class="schedule-grid" id="scheduleGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership Section -->
+    <section class="section section-alt" id="membership">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Flexible Memberships</span>
+          <h2>Transparent Plans. Zero Hidden Fees.</h2>
+          <p class="section-subtitle">
+            Choose the training access that fits your routine. Switch to annual billing to save 20% every month.
+          </p>
+        </div>
+
+        <div style="text-align: center;">
+          <div class="billing-toggle" role="group" aria-label="Billing cycle">
+            <button class="billing-option active" data-billing="monthly" type="button">Monthly</button>
+            <button class="billing-option" data-billing="annual" type="button">Annual (Save 20%)</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="plan-card reveal">
+            <h3 class="plan-name">Essential Floor</h3>
+            <p class="plan-desc">Full open-gym access to strength racks, machines, and cardio floor.</p>
+            <div class="plan-price">
+              <span class="plan-currency">$</span>
+              <span class="plan-amount" data-monthly="39" data-annual="31">39</span>
+              <span class="plan-period">/ month</span>
+            </div>
+            <ul class="plan-features">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                Unlimited open gym access (5:30 AM – 10:30 PM)
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                Initial fitness &amp; posture assessment
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                Locker rooms, showers &amp; free Wi-Fi
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                No long-term cancellation lock-in
+              </li>
+            </ul>
+            <button class="btn btn-outline choose-plan-btn" data-plan="Essential Floor" type="button">Choose Essential</button>
+          </article>
+
+          <article class="plan-card popular reveal">
+            <span class="popular-pill">Most Popular</span>
+            <h3 class="plan-name">Performance Pro</h3>
+            <p class="plan-desc">Open gym plus unlimited group HIIT, strength, and mobility classes.</p>
+            <div class="plan-price">
+              <span class="plan-currency">$</span>
+              <span class="plan-amount" data-monthly="69" data-annual="55">69</span>
+              <span class="plan-period">/ month</span>
+            </div>
+            <ul class="plan-features">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                Everything in Essential Floor
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                Unlimited group classes (Strength, HIIT, Yoga)
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                Monthly InBody scan &amp; macro guide
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                2 guest passes per month for friends
+              </li>
+            </ul>
+            <button class="btn btn-primary choose-plan-btn" data-plan="Performance Pro" type="button">Join Performance Pro</button>
+          </article>
+
+          <article class="plan-card reveal">
+            <h3 class="plan-name">Elite Coaching</h3>
+            <p class="plan-desc">Dedicated 1-on-1 personal training, custom programming, and nutrition.</p>
+            <div class="plan-price">
+              <span class="plan-currency">$</span>
+              <span class="plan-amount" data-monthly="149" data-annual="119">149</span>
+              <span class="plan-period">/ month</span>
+            </div>
+            <ul class="plan-features">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                Everything in Performance Pro
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                4 private 1-on-1 coaching sessions / month
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                Custom workout &amp; meal habit blueprint
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+                Priority recovery studio &amp; locker access
+              </li>
+            </ul>
+            <button class="btn btn-outline choose-plan-btn" data-plan="Elite Coaching" type="button">Apply For Coaching</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coaches Section -->
+    <section class="section" id="coaches">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Coaching Team</span>
+          <h2>Guided By Certified Experts</h2>
+          <p class="section-subtitle">
+            Real accountability from coaches who know your name, your lifting numbers, and your long-term health goals.
+          </p>
+        </div>
+
+        <div class="coaches-grid">
+          <article class="coach-card reveal">
+            <div class="coach-avatar">S</div>
+            <span class="coach-role">Founder &amp; Head Strength Coach</span>
+            <h3>Susmita Sharma</h3>
+            <p>
+              Certified strength &amp; conditioning specialist with 9+ years coaching barbell mechanics, women's strength transformations, and athletic longevity.
+            </p>
+          </article>
+
+          <article class="coach-card reveal">
+            <div class="coach-avatar">A</div>
+            <span class="coach-role">Metabolic Conditioning Lead</span>
+            <h3>Aarav Verma</h3>
+            <p>
+              Former collegiate sprinter specializing in HIIT energy systems, sled conditioning, and sustainable fat-loss programming.
+            </p>
+          </article>
+
+          <article class="coach-card reveal">
+            <div class="coach-avatar">M</div>
+            <span class="coach-role">Mobility &amp; Recovery Specialist</span>
+            <h3>Maya Thapa</h3>
+            <p>
+              200-RYT yoga instructor and corrective exercise coach focused on shoulder/hip mobility, core stability, and active recovery.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free Trial & Contact Section -->
+    <section class="section section-alt" id="join">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="eyebrow">Start Today</span>
+            <h2>Book Your 3-Day Free Trial Pass</h2>
+            <p class="section-subtitle">
+              Step onto the floor, meet our coaches, and test any group class before committing. Fill out the pass request and we will reserve your spot.
+            </p>
+
+            <div class="contact-cards">
+              <div class="info-box">
+                <strong>Gym Hours</strong>
+                <p>Monday – Saturday: 5:30 AM – 10:30 PM<br />Sunday: 7:00 AM – 6:00 PM</p>
+              </div>
+              <div class="info-box">
+                <strong>Location</strong>
+                <p>248 Athletic Avenue, Fitness Plaza, Level 2</p>
+              </div>
+              <div class="info-box">
+                <strong>Direct Desk</strong>
+                <p>hello@susmitafitness.com &bull; +1 (555) 234-8890</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="trial-form-card reveal" id="trialForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input id="fullName" name="fullName" type="text" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input id="phone" name="phone" type="tel" placeholder="+1 (555) 000-0000" required />
+              </div>
+              <div class="form-group full">
+                <label for="email">Email Address</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="goal">Primary Fitness Goal</label>
+                <select id="goal" name="goal">
+                  <option value="Strength & Muscle">Strength &amp; Muscle Gain</option>
+                  <option value="Fat Loss & Conditioning">Fat Loss &amp; Conditioning</option>
+                  <option value="Mobility & Fitness">General Fitness &amp; Mobility</option>
+                  <option value="Personal Training">1-on-1 Personal Coaching</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="planInterest">Interested Plan</label>
+                <select id="planInterest" name="planInterest">
+                  <option value="3-Day Free Trial">3-Day Free Trial Only</option>
+                  <option value="Essential Floor">Essential Floor ($39/mo)</option>
+                  <option value="Performance Pro">Performance Pro ($69/mo)</option>
+                  <option value="Elite Coaching">Elite Coaching ($149/mo)</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="notes">Preferred Visit Time or Notes (Optional)</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Morning or evening workout preference, any injuries, etc."></textarea>
+              </div>
+              <div class="form-group full">
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                  Reserve My Free Pass
+                </button>
+              </div>
+            </div>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="brand">
+          <img src="assets/logo.svg" alt="Susmita Fitness Gym Logo" class="brand-logo" width="42" height="42" />
+          <div class="brand-text">
+            <span class="brand-name">Susmita <span>Fitness</span></span>
+            <span class="brand-tagline">Strength &amp; Performance Gym</span>
+          </div>
+        </a>
+
+        <ul class="footer-links">
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#membership">Membership</a></li>
+          <li><a href="#join">Free Trial</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> Susmita Fitness Gym. All rights reserved.</span>
+        <span>Train Hard. Recover Smart. Stay Consistent.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
